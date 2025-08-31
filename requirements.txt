@@ -1,0 +1,9 @@
+langchain-openai
+langchain
+python-dotenv
+langchain-core
+langchain-community
+streamlit
+langchain-groq
+faiss-cpu
+langchain-text-splitter
